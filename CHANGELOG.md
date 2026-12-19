@@ -19,6 +19,9 @@ versioning: [SemVer](https://semver.org/).
 
 ### Changed
 
+- The README says a Last.fm key now needs Last.fm Pro: since 1 December 2026 Last.fm
+  answers play counts and tags only for Pro accounts' keys
+
 - One top bar on every screen: the product name, Setup or Playlists, About, the account menu,
   language and theme. The separate "← Playlists" and "← Back" links are gone; the bar and
   the browser's back button take their place

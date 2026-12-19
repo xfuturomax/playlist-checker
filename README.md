@@ -26,7 +26,9 @@ keeps nothing about you, only an anonymous count of visits.
 - **Spotify Premium**, to create your own Spotify developer app (free, about two minutes).
   Spotify allows each such app only five users, so everyone brings their own; the setup
   guide walks you through it.
-- A **Last.fm API key** (free, instant).
+- A **Last.fm API key** on an account with **Last.fm Pro**. Since 1 December 2026 Last.fm
+  answers play counts and tags only for keys whose owner subscribes to Pro, and only Pro
+  accounts can create a key; free keys can still scrobble, which this app does not use.
 
 Only playlists you own or collaborate on can be read. Spotify's own playlists (Release
 Radar, Discover Weekly and the like) are closed to apps; copy their tracks into a playlist
@@ -67,7 +69,9 @@ back to it.
    slash, is the most common way this fails. If Spotify answers
    `INVALID_CLIENT: Invalid redirect URI`, that address is not registered in your app.
 2. **Your Last.fm key.** Get one at https://www.last.fm/api/account/create (existing keys:
-   https://www.last.fm/api/accounts). The guide checks it with a live request. If Last.fm
+   https://www.last.fm/api/accounts); both need Last.fm Pro
+   (https://www.last.fm/pro). The guide checks it with a live request, and a key without
+   Pro fails that check. If Last.fm
    stops accepting it later, the analysis stops and says so rather than reporting every
    artist as unheard.
 3. **Sign in** with Spotify. Your own app authorises you; nobody has to add you anywhere.
